@@ -1,0 +1,44 @@
+.header {
+    background-color: rgb(0, 186, 211);
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.5);
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+
+ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 16px;
+    border-radius: 4px;
+    transition: background 0.2s, color 0.2s, transform 0.7s, box-shadow 0.3s, font-size 0.3s;
+    font-size: 1rem;
+}
+
+ul li a[href="#home"] {
+    background: #550e7e;
+}
+ul li a[href="#sobre"] {
+    background: #ddb11f;
+}
+ul li a[href="#contato"] {
+    background: #dc3545;
+}
+
+ul li a:hover {
+    opacity: 0.95;
+    transform: translateY(-8px) scale(1.2);
+    font-size: 1.2rem;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.18);
+}
