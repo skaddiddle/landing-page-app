@@ -1,22 +1,48 @@
 .header {
-    background-color: rgb(0, 186, 211);
+    background-color: rgb(19, 17, 17);
     color: white;
     padding: 15px 40px;
-    display: flex;
-    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.5);
-    justify-content: space-between;
+    display: flex; /* Organizar de forma automática  */
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.5); /* Sombra da caixa  */
+    justify-content: space-between; /* Espaço igual entre os itens  */
     align-items: center;
 }
 
-
-
-ul {
-    display: flex;
-    gap: 30px;
-    list-style: none;
+.logo {
+    font-size: 1.5rem; /* Multiplica a fonte padrão. 1rem = 16px */
+    font-weight: bold; /* Digita o texto em negrito */
 }
 
-ul li a {
+
+
+.navbar ul {
+    display: flex; /* Configurar marcadores  */
+    gap: 20px; /* Espaçamento entre os componentes  */
+    list-style: none; /* Configurar marcadores  */
+    margin: 0; /* Margem externa */
+    padding: 0; /* Margin interna */
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none; /* Ira o sublinhado do link  */
+    font-weight: bold;
+    padding: 8px 16px;
+    border-radius: 4px;
+    transition: color 0.3s; /* Transição suave para a mudança de cor */
+    font-size: 1rem;
+}
+
+.navbar a:hover {
+    color: rgb(255, 129, 25); /* Cor do texto ao passar o mouse  */
+}
+
+
+body {
+    background-color: rgb(200, 200, 200);
+}
+
+/* ul li a {
     color: white;
     text-decoration: none;
     font-weight: bold;
@@ -26,7 +52,7 @@ ul li a {
     font-size: 1rem;
 }
 
-ul li a[href="#home"] {
+ul li a[href="#"] {
     background: #550e7e;
 }
 ul li a[href="#sobre"] {
@@ -41,4 +67,4 @@ ul li a:hover {
     transform: translateY(-8px) scale(1.2);
     font-size: 1.2rem;
     box-shadow: 0 8px 24px rgba(0,0,0,0.18);
-}
+} */
